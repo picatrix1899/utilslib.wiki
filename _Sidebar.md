@@ -1,4 +1,4 @@
 * Colors
  * Normal
    * LDR
-     * Color3
+     * [Color3](Color3)
